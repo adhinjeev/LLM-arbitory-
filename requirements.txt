@@ -1,0 +1,27 @@
+# ─── Core LLM & Agent Framework ───────────────────────────────────────────────
+langgraph>=0.2.0
+langchain-core>=0.2.0
+
+# ─── Structured LLM Outputs ────────────────────────────────────────────────────
+instructor>=1.3.0
+pydantic>=2.7.0
+
+# ─── LLM Provider SDKs ────────────────────────────────────────────────────────
+openai>=1.35.0          # GPT-4o (Accuracy Critic + Adjudicator)
+google-generativeai     # Gemini 1.5 Pro (Logic Critic)
+# Ollama is accessed via its OpenAI-compatible endpoint — no extra SDK needed
+
+# ─── API Server ────────────────────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+
+# ─── Dashboard ────────────────────────────────────────────────────────────────
+streamlit>=1.36.0
+plotly>=5.22.0
+pandas>=2.2.0
+
+# ─── HTTP client (used by ui.py to call the API) ───────────────────────────────
+requests>=2.32.0
+
+# ─── Standard-library back-fills (Python 3.11 already has most of these) ───────
+python-dotenv>=1.0.0    # load .env for local dev
